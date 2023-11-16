@@ -1,0 +1,24 @@
+const n 15
+
+n
+mov_a_c
+sb_b
+
+# keep increasing
+label inc
+	add
+	mov_d_b
+	sb_b
+	lb_d
+inc
+j_z # until beep
+
+1
+mov_a_c
+# keep decreasing forever
+label dec
+	sub
+	mov_d_b
+	sb_d
+dec
+j

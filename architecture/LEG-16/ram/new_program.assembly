@@ -1,0 +1,23 @@
+label read
+  i1|add 0 io ram
+  i1|add 1 a a
+  i1|add 0 io ram
+  i1|add 1 a a
+  i1|add 0 io ram
+  i1|add 1 a a
+  i1|add 0 io ram
+  i1|add 1 a a
+i2|j|neq a 32 read
+
+i1|i2|add 0 0 a
+
+label write
+  i1|add 0 ram io
+  i1|add 1 a a
+  i1|add 0 ram io
+  i1|add 1 a a
+  i1|add 0 ram io
+  i1|add 1 a a
+  i1|add 0 ram io
+  i1|add 1 a a
+i2|j|neq a 32 write
