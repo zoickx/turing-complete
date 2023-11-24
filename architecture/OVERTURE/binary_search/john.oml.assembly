@@ -1,24 +1,22 @@
-const n 15
+const n 14
 
 n
-mov_a_c
-sb_b
+mov|fa|tc
+mov|fb|out
 
 # keep increasing
 label inc
 	add
-	mov_d_b
-	sb_b
-	lb_d
-inc
-j_z # until beep
+	mov|fd|tb
+	mov|fb|out
+	mov|in|td
+inc j_z # until beep
 
 1
-mov_a_c
+mov|fa|tc
 # keep decreasing forever
 label dec
 	sub
-	mov_d_b
-	sb_d
-dec
-j
+	mov|fd|tb
+	mov|fd|out
+dec j
