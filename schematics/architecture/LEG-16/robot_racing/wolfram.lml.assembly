@@ -6,8 +6,6 @@ const uj i1|i2|j
 const _ 0
 #########################
 
-const mod div
-
 const right 0b00
 const down 0b01
 const left 0b10

@@ -16,7 +16,7 @@ j|ult rem den done
 label loop
 	sub rem den rem
 	i1|add 1 quo quo
-j|uge rem den loop
+j|ule den rem loop
 
 label done
 mov _ quo io
