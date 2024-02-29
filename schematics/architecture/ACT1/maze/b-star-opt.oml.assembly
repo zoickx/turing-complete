@@ -5,6 +5,7 @@ const right 2
 const chill 3
 const actn  4
 const pew   5
+#########################
 
 # quick actions
 const now     mov | fa | out
